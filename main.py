@@ -6,8 +6,8 @@
 import os
 
 SENTENCE = (
-    "Error 418: Human is a teapot — short on sleep, low on patience, "
-    "currently pouring feelings instead of coffee."
+    "Error 418: Human is a teapot — low on sleep, out of patience, "
+    "pouring out feelings instead of coffee."
 )
 
 
