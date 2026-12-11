@@ -4,4 +4,4 @@
 
 Entry for [make.fun](https://make.fun/bounty/u-hamsyh-funniest-error-message-for-real-life-wins-2930ba2b): the funniest single-sentence error message for an everyday human problem, with a realistic error code. `main.py` writes the sentence to `/output/entry.txt` (19 words, one sentence).
 
-> Error 418: Human is a teapot — short on sleep, low on patience, currently pouring feelings instead of coffee.
+> Error 418: Human is a teapot — low on sleep, out of patience, pouring out feelings instead of coffee.
