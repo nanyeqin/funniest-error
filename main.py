@@ -7,14 +7,16 @@ import os
 
 SENTENCE = (
     "Error 418: Human is a teapot — low on sleep, out of patience, "
-    "pouring out feelings instead of coffee."
+    "pouring feelings instead of coffee since 6 a.m."
 )
 
 
 def main():
+    sentence = " ".join(SENTENCE.split())
+    assert "\n" not in sentence
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as f:
-        f.write(SENTENCE)
+        f.write(sentence)
 
 
 if __name__ == "__main__":
